@@ -9,7 +9,7 @@
 //!
 //! - Register layout, bit meanings and the hardware/programmed reset values:
 //!   Synertek SY6551 datasheet, 1979 Synertek Data Catalog pp. 5-91..5-98
-//!   (`reference/by-topic/riot-6532/1979-synertek-data-catalog.txt`; the
+//!   (1979 Synertek Data Catalog, Synertek Incorporated; the
 //!   register figures were read from the page images, PDF pp. 227-228,
 //!   because the text layer interleaves their columns).
 //! - Baud-rate divisors, the `CTS` gate on `TDRE`, and the IRQ-source
