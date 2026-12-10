@@ -14,7 +14,7 @@
 //!   because the text layer interleaves their columns).
 //! - Baud-rate divisors, the `CTS` gate on `TDRE`, and the IRQ-source
 //!   bookkeeping follow MAME's `mos6551.cpp` as the reference implementation
-//!   (`198x/emulators/multi-system/mame/src/devices/machine/mos6551.cpp`).
+//!   (`src/devices/machine/mos6551.cpp`).
 //!
 //! # Where this departs from the Synertek text
 //!
